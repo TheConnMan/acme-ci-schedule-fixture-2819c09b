@@ -1,0 +1,11 @@
+name: Schedule control
+
+on:
+  schedule:
+    - cron: '11,26,41,56 * * * *'
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'
