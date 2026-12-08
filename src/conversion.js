@@ -7,4 +7,3 @@ export function convertCentimetersToMeters(centimeters) {
 export function describeMeters(meters) {
   return `${meters} ${unitSymbol('meter')}`;
 }
-export const broken = ;
