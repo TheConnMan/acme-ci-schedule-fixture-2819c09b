@@ -1,1 +1,1 @@
-export const label = 'Unit converter';
+export const label = 'Converter';
