@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest';
 import { convertCentimetersToMeters } from '../src/conversion.js';
 
-test('one hundred centimeters is one meter', () => {
+test('one hundred centimeters is one meter (ineffective)', () => {
   expect(convertCentimetersToMeters(100)).toBe(1);
 });
 
